@@ -1,3 +1,5 @@
+<img width="4834" height="2590" alt="image" src="https://github.com/user-attachments/assets/aae984ff-8157-421c-9fa2-d46adf5dd92b" />
+
 # Pika
 
 Pika is a modern, multi-tenant helpdesk and customer support platform built for teams. It supports workspaces, role-based access, tickets, conversations, internal notes, notifications, dashboards, and background jobs — with an architecture designed to evolve into an offline-first PWA.
